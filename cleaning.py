@@ -16,3 +16,5 @@ swap_1 = {
     "FEMALE": "f"
 }
 df["Gender"] = df["Gender"].replace(mapping)
+
+df.to_csv(file_path, index=False)
