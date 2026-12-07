@@ -7,9 +7,9 @@ The goal of this project is to better understand the relationship between demogr
 ## Dataset Information
 
 - **Source:** Dataset is from Kaggle. Link: https://www.kaggle.com/datasets/eishatuzzuhra/ai-usage-and-impact-on-students-and-professionals 
-- **File:** `my_data.csv`
-- **Rows:** 500  
-- **Key columns:** age, income, target
+- **File:** `AI_Usage_and_Impact_on_Students_and_Professionals.csv`
+- **Rows:** 301
+- **Key columns:** Age, Profession, AI_Tool, AI_Purpose, Time_Saved_Hours_Per_Week
 
 ## How to Run
 
