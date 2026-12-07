@@ -1,12 +1,12 @@
-This is my Capstone project repository for my DS150 class.
+This is Simon Bowman and Max Grosland's Capstone project repository for our DS150 class.
 
-# Project Title
+# Examining the Impacts and Use Cases of AI over a Variety of Demographics. 
 
-A one-sentence description of what this project is about.
+The goal of this project is to better understand the relationship between demographic factors (Age, Sex / Gender, etc.) and the impact that AI has on them. We are also hoping to explore other factors beyond impact such as daily usage and reliance. 
 
-## Dataset
+## Dataset Information
 
-- **Source:** Where the data came from (e.g., Kaggle, UCI, class portal)
+- **Source:** Dataset is from Kaggle. Link: https://www.kaggle.com/datasets/eishatuzzuhra/ai-usage-and-impact-on-students-and-professionals 
 - **File:** `my_data.csv`
 - **Rows:** 500  
 - **Key columns:** age, income, target
